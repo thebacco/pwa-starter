@@ -1,0 +1,19 @@
+﻿{
+  "name": "Rhino PWA Starter",
+  "short_name": "Rhino App",
+  "description": "A reusable mobile-first PWA starter for Rhino staff tools.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fffdf8",
+  "theme_color": "#fffdf8",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
